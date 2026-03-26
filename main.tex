@@ -1,0 +1,35 @@
+\input{fixos/pacotes}
+\input{fixos/informacoes.tex}
+
+\usepackage[utf8]{inputenc} % Codificação do texto
+\usepackage[T1]{fontenc}    % Seleção de código de fonte
+%\usepackage[brazil]{babel}  % Idioma
+\usepackage[style=abnt,backend=biber]{biblatex} 
+\usepackage{subfig}
+\usepackage{siunitx}
+
+% Usando o biblatex com estilo ABNT
+\addbibresource{ref.bib} % Arquivo .bib onde suas referências estão
+\begin{document}
+
+\input{editaveis/1_capa.tex}
+
+
+
+\newpage
+
+
+\justifying
+% \input{editaveis/2_palavras_chave.tex}
+%\input{editaveis/3_resumo.tex}
+\input{editaveis/4_introducao.tex}
+\input{editaveis/5_metodologia.tex}
+\input{editaveis/6_desenvolvimento}
+\input{editaveis/7_resultados.tex}
+
+
+
+% \bibliographystyle{ieeetr}
+% \bibliography{ref}
+\printbibliography  % Imprime a bibliografia ao final do documento
+\end{document}

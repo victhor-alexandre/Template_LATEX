@@ -1,0 +1,10 @@
+# Core LaTeX
+*.aux, *.log, *.toc, *.out, *.gz, *.pdf
+*.fls, *.fdb_latexmk, *.synctex.gz
+
+# Bibliography
+*.bbl, *.blg, *.bcf, *.run.xml
+
+# Editor specific
+.vscode/
+.nvim/

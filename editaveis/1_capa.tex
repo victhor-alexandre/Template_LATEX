@@ -1,0 +1,46 @@
+\definecolor{TitansRed}{HTML}{132F40}   % UM Logo Color
+
+\def\logo{{
+\includegraphics[width=30mm]{figuras/fixos/UnB.png}
+}}
+
+
+\newcommand\AlCentroPagina[1]{%
+\AddToShipoutPicture*{\AtPageCenter{%
+\makebox(0,-50){\transparent{0.15}\includegraphics[width=0.5\paperwidth]{#1}}}}}
+
+{\begingroup
+\AlCentroPagina{figuras/fixos/Unb_pb.png}
+\parbox[b][0.95\textheight][t]{0.2\textwidth}{\raggedleft\logo}
+\hspace*{2ex}
+\textcolor{TitansRed}{\rule{2pt}{0.95\textheight}}
+\hspace*{2ex}
+\parbox[b][0.95\textheight][t]{0.7\textwidth}{
+\setlength{\parindent}{0pt}
+%%\fontfamily{pag}\selectfont
+\sffamily
+
+
+
+%%% EDITAR A CAPA %%%%
+
+%Para editar a capa basta acompanhar os dados indicados a baixo.
+
+{\Huge\bfseries{{\textcolor{TitansRed}{DISCIPLINA}}}}
+\\[0.75cm]
+{\Large\textit {TÍTULO DO RELATÓRIO
+}}\\[3.3cm]
+
+{\large\bfseries {Victhor Alexandre V. C. da Silva - 180037978}}  \\[0.5cm]
+
+
+%{\large {}} \\[1.5cm]
+%{\large {Matrícula: }} \\ [0.5cm]
+{\large {FCTE - Faculdade de Ciências e Tecnologias em Engenharia}} \\[0.5cm]
+{\large {Universidade de Brasília}} \\
+\vfill
+{\LARGE\bfseries {ANO.SEMESTRE}}\\[\baselineskip]
+%{\footnotesize\textit {Desenvolvimento da Universidade de Brasília.}}
+}
+\thispagestyle{empty}
+\endgroup}
